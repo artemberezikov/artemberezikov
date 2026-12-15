@@ -16,16 +16,17 @@
 |---|---|
 | Поддержка | Helpdesk, Jira, управление доступами, диагностика, настройка ПК и ПО, сети |
 | Разработка (учусь) | Python, C# / .NET (WPF), FastAPI (базово), HTML / CSS / JS, Blender Python API |
-| Инструменты | Git, VS Code, Blender, Unity, Unreal Engine, Godot |
+| Инструменты | Git, VS Code, Blender, Unity, Unreal Engine 5 (C++), Godot |
 
 ### Пет-проекты
 
 | Проект | Что это | Стек |
 |---|---|---|
+| **[MotoGenesis](https://github.com/artemberezikov/MotoGenesis)** | Мотосимулятор от первого лица: физика спортбайка (наклон, сцепление на мокром асфальте, ABS), живой трафик с разными характерами водителей, ночной город под дождём. Есть видео и скриншоты | Unreal Engine 5, C++, Blender |
 | **[AURA](https://github.com/artemberezikov/AURA)** | Утилита для Windows: карта диска, очистка мусора, управление автозагрузкой, удаление программ с остатками. Всё обратимо: резервные копии, Корзина, .reg-бэкап | C#, .NET 8, WPF, Registry, WinAPI |
 | **Site Brain** | Десктоп-программа, которая собирает сайт по техническому заданию: этапы генерации, кэш, лимит циклов правок | Python, FastAPI, pywebview, PyInstaller |
 | **ModelForge** | Генератор воксельных 3D-моделей в Blender — набор динозавров, разбитых по костям под анимацию | Python, Blender API |
 | **Бақша** | Одностраничный сайт доставки овощей и фруктов: корзина, вход по номеру телефона, заказы в WhatsApp и Telegram | HTML, CSS, JS |
 | **AutoPortal** | Автосправочник: модели, инструкции по ремонту, запчасти, поиск по VIN, калькулятор нормо-часов | Frontend + backend + БД |
-| **Боты** | Telegram- и Discord-боты: приём заявок в сообщество, автоматизация рутины | Telegram Bot API, Discord API |
+| **[KATANA Bot](https://github.com/artemberezikov/KATANA-Discord-Bot)** | Discord-бот набора в клан: анкета, рассмотрение заявок штабом кнопками, выдача ролей, закрытые разделы, временные голосовые каналы | Python, discord.py |
 | **Игры** | Прототипы: физический party-brawler на UE5 и 2D pixel-art roguelite на Godot | Unreal Engine 5, Godot, Blender |
